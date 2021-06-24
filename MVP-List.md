@@ -7,7 +7,7 @@ Shmedium is a clone of the popular online publishing platform Medium.  Shmedium 
   * Users can create an account and login, or a guest demo will be provided to peruse the site. 
 
 # **3. Stories**
-  * Users can publish writings through posts on any topic.  
+  * Users can publish writings on any topic via posts.  
 
 # **4. Commenting on Stories**
   * Users can comment on other user's posts as a way of connecting users.  
