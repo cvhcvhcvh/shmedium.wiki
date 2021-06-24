@@ -4,7 +4,7 @@ Shmedium is a clone of the popular online publishing platform Medium.  Shmedium 
   * The site will be live hoisted on the Heroku app.
 
 # **2. User Authentication**
-  * Users can create an account and login, or a guest demo will be provided to peruse the site. 
+  * Users can create an account and login; or, a guest demo will be provided to peruse the site. 
 
 # **3. Stories**
   * Users can publish writings on any topic via posts.  
