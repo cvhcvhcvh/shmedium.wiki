@@ -1,5 +1,7 @@
 Welcome to the Shmedium wiki!
 
+Design Docs:
+
 * [MVP List](https://github.com/cvhcvhcvh/Shmedium/wiki/MVP-List)
 * [Database Schema](https://github.com/cvhcvhcvh/Shmedium/wiki/Database-Schema)
 * [Sample State](https://github.com/cvhcvhcvh/Shmedium/wiki/Sample-State)
