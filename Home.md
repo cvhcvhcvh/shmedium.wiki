@@ -1,4 +1,4 @@
-Welcome to the Shmedium wiki!
+Welcome to the shmedium wiki!
 
 Design Docs:
 
