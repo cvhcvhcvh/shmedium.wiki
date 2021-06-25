@@ -4,50 +4,50 @@ Schema
 
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|not null, primary key|
-|email|string|not null, indexed, unique|
-|first_name|string|not null|
-|last_name|string|not null|
-|password_digest|string|not null|
-|session_token|string|not null, indexed, unique|
+|`id`|integer|not null, primary key|
+|`email`|string|not null, indexed, unique|
+|`first_name`|string|not null|
+|`last_name`|string|not null|
+|`password_digest`|string|not null|
+|`session_token`|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 # Stories
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|not null, primary key|
-|title|string|not null|
-|body|string|not null|
-|author_id|integer|not null, indexed, unique|
+|`id`|integer|not null, primary key|
+|`title`|string|not null|
+|`body`|string|not null|
+|`author_id`|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
  
 # Responses 
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|not null, primary key|
-|body|string|not null|
-|author_id|integer|not null, indexed, unique|
-|story_id|integer|not null, indexed, unique|
+|`id`|integer|not null, primary key|
+|`body`|string|not null|
+|`author_id`|integer|not null, indexed, unique|
+|`story_id`|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 # Follows
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|not null, primary key|
-|follower_id|integer|not null, indexed, unique|
-|user_id|integer|not null, indexed, unique|
+|`id`|integer|not null, primary key|
+|`follower_id`|integer|not null, indexed, unique|
+|`user_id`|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 # Claps
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed, unique, foreign key|
-|story_id|integer|not nill, indexed|
+|`id`|integer|not null, primary key|
+|`user_id`|integer|not null, indexed, unique, foreign key|
+|`story_id`|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
