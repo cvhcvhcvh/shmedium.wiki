@@ -31,11 +31,12 @@ Schema
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-# Replies
+# Follows
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|body|string|not null|
+|follower_id|integer|not null, indexed, unique|
 |author_id|integer|not null, indexed, unique|
-|response_id|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+    
