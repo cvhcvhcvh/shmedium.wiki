@@ -38,7 +38,16 @@ Schema
 |-|-|-|
 |id|integer|not null, primary key|
 |follower_id|integer|not null, indexed, unique|
-|author_id|integer|not null, indexed, unique|
+|user_id|integer|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+# Claps
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, unique, foreign key|
+|story_id|integer|not nill, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
