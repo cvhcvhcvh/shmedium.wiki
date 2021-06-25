@@ -16,7 +16,8 @@ Schema
 # Stories
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|title|string|not null, primary key|
+|id|integer|not null, primary key|
+|title|string|not null|
 |body|string|not null|
 |author_id|integer|not null, indexed, unique|
 |created_at|datetime|not null|
@@ -25,7 +26,8 @@ Schema
 # Responses 
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|body|string|not null, primary key|
+|id|integer|not null, primary key|
+|body|string|not null|
 |author_id|integer|not null, indexed, unique|
 |story_id|integer|not null, indexed, unique|
 |created_at|datetime|not null|
@@ -34,7 +36,8 @@ Schema
 # Follows
 | Column Name | Date Type | Detail | 
 |-|-|-|
-|follower_id|integer|not null, indexed, unique, primary key|
+|id|integer|not null, primary key|
+|follower_id|integer|not null, indexed, unique|
 |author_id|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
