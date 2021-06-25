@@ -22,6 +22,7 @@ Schema
 |`author_id`|integer|not null, indexed, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+* `author_id` references `users`
  
 # Responses 
 | Column Name | Date Type | Detail | 
