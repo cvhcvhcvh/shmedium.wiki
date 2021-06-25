@@ -13,4 +13,12 @@ Schema
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-# 
+# Stories
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|title|string|not null, primary key|
+|body|string|not null|
+|author_id|integer|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+ 
