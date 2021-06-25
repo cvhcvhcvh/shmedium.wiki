@@ -33,6 +33,7 @@ Schema
 |`story_id`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+* `author_id` references `users`
 
 # Follows
 | Column Name | Date Type | Detail | 
@@ -42,6 +43,7 @@ Schema
 |`user_id`|integer|not null, indexed, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+* `follower_id` and `user_id` reference `users`
 
 # Claps
 | Column Name | Date Type | Detail | 
@@ -51,5 +53,7 @@ Schema
 |`story_id`|integer|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+* `user_id` references `users`
+* `story_id` references `stories`
 
     
