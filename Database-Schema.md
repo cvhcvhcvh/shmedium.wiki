@@ -22,3 +22,20 @@ Schema
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
  
+# Responses 
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|body|string|not null|
+|author_id|integer|not null, indexed, unique|
+|story_id|integer|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+# Replies
+| Column Name | Date Type | Detail | 
+|-|-|-|
+|body|string|not null|
+|author_id|integer|not null, indexed, unique|
+|response_id|integer|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
