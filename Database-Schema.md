@@ -38,10 +38,10 @@
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`follower_id`|integer|not null, indexed, unique|
-|`user_id`|integer|not null, indexed, unique|
+|`followee_id`|integer|not null, indexed, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* `follower_id` and `user_id` reference `users`
+* `follower_id` and `followee_id` reference `users`
 
 # Claps
 | Column Name | Date Type | Detail | 
