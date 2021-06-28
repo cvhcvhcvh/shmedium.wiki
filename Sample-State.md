@@ -1,5 +1,6 @@
 Sample State
 
+```json
 {
   entities: {
     users: {
@@ -124,3 +125,4 @@ Sample State
     currentUserId: 1
   }
 }
+```
