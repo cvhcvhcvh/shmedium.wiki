@@ -5,120 +5,96 @@ Sample State
     users: {
       1: {
         id: 1,
-        fullname: "John Doe",
-        authoredStories: [11, 13],
-        authoredResponses: [],
-        followers: [],
-        following: [2, 3],
-        clappedStories: [12],
+        email: "samdoestaz@gmail.com",
+        first_name: "Sam",
+        last_name: "Sacco",
+        created_at: "datetime"
       },
       2: {
         id: 2,
-        fullname: "Jane Doe",
-        authoredStories: [12],
-        authoredResponses: [23],
-        followers: [1, 3],
-        following: [],
-        clappedStories: [],
+        email: "jackgoesbananas@gmail.com",
+        first_name: "Jack",
+        last_name: "Liu",
+        created_at: "datetime"
       },
       3: {
         id: 3,
-        fullname: "Janet Smith",
-        authoredStories: [],
-        authoredResponses: [21, 22],
-        followers: [1],
-        following: [2],
-        clappedStories: [11, 13],
+        email: "raphisralph@gmail.com",
+        first_name: "Raph",
+        last_name: "Talatala",
+        created_at: "datetime"
       }
     },
     stories: {
-      11: {
-        id: 11,
-        title: "This is a sample title",
-        body: "This is a sample body",
-        authorId: 1,
+      1: {
+        id: 1,
+        title: "test",
+        body: "test",
+        author_id: 1,
+        created_at: "datetime"
       },
-      12: {
-        id: 12,
-        title: "This is another sample title",
-        body: "This is another sample body",
-        url: "https://wwww.thisisasample.com/",
-        authorId: 2,
+      2: {
+        id: 2,
+        title: "test",
+        body: "test",
+        author_id: 2,
+        created_at: "datetime"
       },
-      13: {
-        id: 13,
-        title: "This is the final sample title",
-        body: "This is the final sample body",
-        authorId: 1,
+      3: {
+        id: 3,
+        title: "test",
+        body: "test",
+        author_id: 3,
+        created_at: "datetime"
       }
     },
     responses: {
-      21: {
-        id: 21,
-        body: "This is a sample response",
-        authorId: 3,
-        storyId: 11,
+      1: {
+        id: 1,
+        body: "test",
+        author_id: 1,
+        story_id: 11,
+        created_at: "datetime"
       },
-      22: {
-        id: 22,
-        body: "This is another sample response",
-        authorId: 3,
-        storyId: 12,
-      }
-      23: {
-        id: 23,
-        body: "This is the final sample response",
-        authorId: 2,
-        storyId: 12,
+      2: {
+        id: 2,
+        body: "test",
+        author_id: 2,
+        story_id: 12,
+        created_at: "datetime"
       }
     },
     follows: {
-      31: {
+      1: {
         id: 31,
-        followerId: 1,
-        followeeId: 2,
+        follower_id: 1,
+        followee_id: 2,
       },
-      32: {
+      2: {
         id: 32,
-        followerId: 1,
-        followeeId: 3,
+        follower_id: 1,
+        followee_id: 3,
       },
-      33: {
-        id: 33,
-        followerId: 3,
-        followeeId: 2,
-      }
     },
     claps: {
-      41: {
-        id: 41,
-        userId: 1,
-        storyId: 12,
+      1: {
+        id: 1,
+        user_id: 1,
+        story_id: 1,
       },
-      42: {
-        id: 42,
-        userId: 3,
-        storyId: 11,
+      2: {
+        id: 2,
+        user_id: 2,
+        story_id: 2,
       },
-      43: {
-        id: 43,
-        userId: 3,
-        storyId: 13,
-      }
     }
   },
   ui: {
     loading: true/false
   },
   errors: {
-    signup: [
-      "Your Fullname, Email and Password cannot be left blank.",
-      "Must be a valid Email address.",
-      "Password must be a minimum of 6 characters."
-    ],
-    login: ["Incorrect Email and/or Password. Please try again."],
-    storyForm: ["A story cannot be published without both a title and body."],
-    responseForm: ["The body of your response cannot be left blank."],
+    signup: ["First name cannot be blank."],
+    login: ["Invalid Username and/or Password."]
   },
   session: {
     currentUserId: 1
