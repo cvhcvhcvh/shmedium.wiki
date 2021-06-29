@@ -11,4 +11,4 @@
 # Paths #
 * `/`
    * `Feed`
-     * Homepage dictating whether or not user is logged in or not.
+     * Homepage dictating login status
