@@ -1,3 +1,4 @@
+```
 Component Hierarchy
 Root
 App
@@ -31,3 +32,4 @@ This is where current users will be able to write up new stories to post to thei
 /stories/:id/update
 StoryForm
 When a current user clicks to update a posted story they will be linked here
+```
