@@ -1,6 +1,6 @@
 # Components # 
 
-`Root`
+*`Root`
   * `App`
     * `Navbar`
     * `Home`
@@ -8,4 +8,7 @@
     * `Sidebar`
     * `Footer`
 
-# Routes # 
+# Paths #
+* `/`
+   * `Feed`
+     * Homepage dictating whether or not user is logged in or not.
