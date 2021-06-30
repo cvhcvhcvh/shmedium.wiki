@@ -9,73 +9,73 @@
 
 ## Session
 
-*Login
+* Login
 
-  *"POST" /api/session API::SessionsController#create
+   *   "POST" /api/session API::SessionsController#create
 
-*Logout
+* Logout
 
-  *"DELETE" /api/session API::SessionsController#destroy
+   *   "DELETE" /api/session API::SessionsController#destroy
 
 
 ## Stories 
 
-*Get stories
+* Get stories
 
-  *"GET" /api/stories API::StoriesController#index
-
-
-*create new stories
-
-  *"POST" /api/stories API::StoriesController#create
+    *   "GET" /api/stories API::StoriesController#index
 
 
-*update stories
+* Create new stories
 
-  *"PATCH" /api/stories/:id API::StoriesController#update
+   *   "POST" /api/stories API::StoriesController#create
 
 
-*delete stories
+* Update stories
 
-  *"DELETE" /api/stories/:id API::StoriesController#destroy
+*   "PATCH" /api/stories/:id API::StoriesController#update
+
+
+* Delete stories
+
+    *   "DELETE" /api/stories/:id API::StoriesController#destroy
 
 
 ## Responses
 
-*Create new response
+* Create new response
 
-  *"POST" /api/stories/:story_id/responses API::ResponsesController#create
-
-
-*edit responses
-
-  *"PATCH" /api/stories/:story_id/responses API::ResponsesController#update
+    *   "POST" /api/stories/:story_id/responses API::ResponsesController#create
 
 
-*delete response
+* Edit responses
 
-  *"DELETE" /api/stories/:story_id/responses API::ResponsesController#destroy
+    *   "PATCH" /api/stories/:story_id/responses API::ResponsesController#update
+
+
+* Delete response
+
+    *   "DELETE" /api/stories/:story_id/responses API::ResponsesController#destroy
 
 
 ## Follows 
 
-*Follow
+* Follow
 
-  *"POST" /api/users/:user_id/follows
+    *   "POST" /api/users/:user_id/follows
 
 
-*Unfollow
+* Unfollow
 
-  *"DELETE" /api/follows/:id
+   *   "DELETE" /api/follows/:id
 
 
 ## Claps
 
-*Add a clap
+* Add a clap
 
-  *"POST" /api/stories/:story_id/claps
+   *   "POST" /api/stories/:story_id/claps
 
 
-*remove a clap
+* Remove a clap
 
-  *"DELETE" /api/claps/:id
+   *   "DELETE" /api/claps/:id
