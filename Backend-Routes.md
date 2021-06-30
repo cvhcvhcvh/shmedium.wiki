@@ -1,23 +1,23 @@
 # Backend routes
 
-HTML
+## HTML
 
 API Endpoints
 
-Users
-Sign Up
+## Users
+*Sign Up
 
-Session
-Login, Logout
+## Session
+*Login, Logout
 
-Stories 
-Get stories, create new stories, update stories, delete stories
+## Stories 
+*Get stories, create new stories, update stories, delete stories
 
-Responses
-Create new response, edit responses, delete response
+## Responses
+*Create new response, edit responses, delete response
 
-Follows 
-Follow, Unfollow
+## Follows 
+*Follow, Unfollow
 
-Claps
-Add a clap, remove a clap
+## Claps
+*Add a clap, remove a clap
