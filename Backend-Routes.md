@@ -10,7 +10,13 @@ API Endpoints
   *"GET" / StaticPagesController#root
 
 ## Session
-*Login, Logout
+*Login
+
+  *"POST" /api/session API::SessionsController#create
+*Logout
+
+  *"DELETE" /api/session API::SessionsController#destroy
+
 
 ## Stories 
 *Get stories, create new stories, update stories, delete stories
