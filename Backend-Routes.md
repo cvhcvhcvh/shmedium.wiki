@@ -3,7 +3,7 @@
 
 ## Users
 
- *Sign Up
+*  Sign Up
 
   *"GET" / StaticPagesController#root
 
