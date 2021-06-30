@@ -3,6 +3,7 @@
 ## HTML
 
 API Endpoints
+*"GET" / StaticPagesController#root
 
 ## Users
 *Sign Up
