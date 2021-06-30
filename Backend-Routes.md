@@ -5,8 +5,9 @@
 API Endpoints
 
 ## Users
-*Sign Up
- *"GET" / StaticPagesController#root
+ *Sign Up
+
+  *"GET" / StaticPagesController#root
 
 ## Session
 *Login, Logout
