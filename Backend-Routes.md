@@ -5,7 +5,7 @@
 
 *  Sign Up
 
-  *"GET" / StaticPagesController#root
+*   "GET" / StaticPagesController#root
 
 ## Session
 
