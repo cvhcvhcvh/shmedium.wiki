@@ -3,10 +3,10 @@
 ## HTML
 
 API Endpoints
-*"GET" / StaticPagesController#root
 
 ## Users
 *Sign Up
+ *"GET" / StaticPagesController#root
 
 ## Session
 *Login, Logout
