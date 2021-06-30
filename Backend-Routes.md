@@ -32,7 +32,7 @@
 
 * Update stories
 
-*   "PATCH" /api/stories/:id API::StoriesController#update
+   *   "PATCH" /api/stories/:id API::StoriesController#update
 
 
 * Delete stories
