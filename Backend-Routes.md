@@ -13,6 +13,7 @@ API Endpoints
 *Login
 
   *"POST" /api/session API::SessionsController#create
+
 *Logout
 
   *"DELETE" /api/session API::SessionsController#destroy
