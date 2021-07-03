@@ -1,6 +1,10 @@
 
 #API Endpoints
 
+## HTML
+GET / StaticPagesController#root
+API Endpoints
+
 ## Users
 
 *  Sign Up
@@ -11,50 +15,49 @@
 
 * Login
 
-   *   "POST" /api/session API::SessionsController#create
+   *   "POST" /api/session 
 
 * Logout
 
-   *   "DELETE" /api/session API::SessionsController#destroy
+   *   "DELETE" /api/session 
 
 
 ## Stories 
 
 * Get stories
 
-    *   "GET" /api/stories API::StoriesController#index
+    *   "GET" /api/stories 
 
 
 * Create new stories
 
-   *   "POST" /api/stories API::StoriesController#create
+   *   "POST" /api/stories
 
 
 * Update stories
 
-   *   "PATCH" /api/stories/:id API::StoriesController#update
+   *   "PATCH" /api/stories/:id 
 
 
 * Delete stories
 
-    *   "DELETE" /api/stories/:id API::StoriesController#destroy
-
+    *   "DELETE" /api/stories/:id 
 
 ## Responses
 
 * Create new response
 
-    *   "POST" /api/stories/:story_id/responses API::ResponsesController#create
+    *   "POST" /api/stories/:story_id/responses
 
 
 * Edit responses
 
-    *   "PATCH" /api/stories/:story_id/responses API::ResponsesController#update
+    *   "PATCH" /api/stories/:story_id/responses 
 
 
 * Delete response
 
-    *   "DELETE" /api/stories/:story_id/responses API::ResponsesController#destroy
+    *   "DELETE" /api/stories/:story_id/responses 
 
 
 ## Follows 
