@@ -5,7 +5,7 @@
 
 *  Sign Up
 
-   *   "GET" / StaticPagesController#root
+   *   "POST /api/users"
 
 ## Session
 
