@@ -1,6 +1,4 @@
 
-#API Endpoints
-
 ## HTML
 GET / StaticPagesController#root
 API Endpoints
