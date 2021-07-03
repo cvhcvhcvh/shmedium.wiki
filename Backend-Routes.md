@@ -5,12 +5,15 @@
 
    *   "POST /api/users"
 
+*  User profile page
+   *    "GET/api/users/:user_id
+
 ## Session
 
 * Login
 
    *   "POST" /api/session 
-
+ 
 * Logout
 
    *   "DELETE" /api/session 
