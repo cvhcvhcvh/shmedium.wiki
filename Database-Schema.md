@@ -28,7 +28,7 @@
 |`body`|string|not null|
 |`author_id`|integer|not null, indexed, foreign key|
 |`respondable_id`|integer|not null, indexed, foreign key|
-|`respondable_type`|integer|not null, indexed, foreign key|
+|`respondable_type`|string|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `author_id` references `users`
@@ -49,7 +49,7 @@
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, unique, foreign key|
 |`respondable_id`|integer|not null, indexed, foreign key|
-|`respondable_type`|integer|not null, indexed, foreign key|
+|`respondable_type`|string|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `user_id` references `users`
