@@ -53,14 +53,16 @@ Sample State
         id: 1,
         body: "test",
         author_id: 1,
-        story_id: 11,
+        respondable_id: 11,
+        respondable_type: story
         created_at: "datetime"
       },
       2: {
         id: 2,
         body: "test",
         author_id: 2,
-        story_id: 12,
+        respondable_id: 12,
+        respondable_type: response
         created_at: "datetime"
       }
     },
@@ -80,12 +82,14 @@ Sample State
       1: {
         id: 1,
         user_id: 1,
-        story_id: 1,
+        respondable_id: 2,
+        respondable_type: story
       },
       2: {
         id: 2,
         user_id: 2,
-        story_id: 2,
+        respondable_id: 1,
+        respondable_type: clap
       },
     }
   },
