@@ -4,7 +4,7 @@
 
 [Click here to see Shmedium.](https://shmedium-app.herokuapp.com/#/)
 
-Shmedium incorporates a combination React and Redux for UI/UX while maintaining a robust backend framework using Ruby on Rails.  
+## Shmedium incorporates a combination React and Redux for UI/UX while maintaining a robust backend framework using Ruby on Rails.  
 
 ## MVPs
 * User Authentication 
