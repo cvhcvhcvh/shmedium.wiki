@@ -12,10 +12,17 @@
 * Claps
 
 ## User Authentication
+* New users can create an account
+* Existing users can log in to an account
+* A demo user can be used to browse the features of the site
 
 ## Stories
+* Viewers who are not account users may read stories
+* Once logged in, a user may publish stories, edit stories, and delete stories
 
 ## Responses
+* A user may respond to stories 
+* A user may also delete a response to a story
 
 
 
