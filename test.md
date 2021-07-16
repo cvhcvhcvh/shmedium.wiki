@@ -1,6 +1,6 @@
 # Shmedium
 
-## Shmedium is a clone of Medium using Rails and React that allows users to create an account, publish stories, and read others' stories by way of following and interacting with other users.  
+# Shmedium is a clone of Medium using Rails and React that allows users to create an account, publish stories, and read others' stories by way of following and interacting with other users.  
 
 [Click here to see Shmedium.](https://shmedium-app.herokuapp.com/#/)
 
