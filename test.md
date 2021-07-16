@@ -24,5 +24,9 @@
 * A user may respond to stories 
 * A user may also delete a response to a story
 
+## Future Features
+* Feed
+* Follows
+* Claps
 
 
